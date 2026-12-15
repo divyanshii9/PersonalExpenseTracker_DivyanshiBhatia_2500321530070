@@ -1,0 +1,8 @@
+# Personal Expense Tracker and Budget Dashboard
+
+pandas
+openpyxl
+matplotlib
+streamlit
+jupyter
+ipykernel
